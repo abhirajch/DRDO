@@ -1,0 +1,4 @@
+weapon_id,weapon_type,ammo,range_km
+W1,Missile,1,150
+W2,Artillery,3,20
+W3,Loitering,2,80

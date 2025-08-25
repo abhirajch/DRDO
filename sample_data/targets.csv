@@ -1,0 +1,4 @@
+target_id,value,latitude,longitude,required_damage_threshold
+T1,100,28.7041,77.1025,0.9
+T2,80,29.0,75.5,0.8
+T3,60,27.5,76.0,0.5
